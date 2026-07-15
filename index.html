@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="calculator">
+
+            <div class="display-box">
+                <input type="text" id="display" readonly>
+            </div>
+
+            <div class="buttons">
+
+                <!-- Row 1 -->
+                <button class="special" onclick="clearDisplay()">AC</button>
+                <button class="special" onclick="deleteLast()">DEL</button>
+                <button onclick="appendValue('(')">(</button>
+                <button onclick="appendValue(')')">)</button>
+                <button onclick="appendValue('%')">%</button>
+
+                <!-- Row 2 -->
+                <button class="function" onclick="calculateFunction('sin')">sin</button>
+                <button class="function" onclick="calculateFunction('cos')">cos</button>
+                <button class="function" onclick="calculateFunction('tan')">tan</button>
+                <button class="function" onclick="calculateFunction('log')">log</button>
+                <button class="function" onclick="calculateFunction('ln')">ln</button>
+
+                <!-- Row 3 -->
+                <button class="function" onclick="calculateFunction('sqrt')">√</button>
+                <button class="function" onclick="calculateFunction('cubeRoot')">∛</button>
+                <button class="function" onclick="calculateFunction('square')">x²</button>
+                <button class="function" onclick="calculateFunction('cube')">x³</button>
+                <button class="function" onclick="calculateFunction('factorial')">n!</button>
+
+                <!-- Row 4 -->
+                <button onclick="appendValue('7')">7</button>
+                <button onclick="appendValue('8')">8</button>
+                <button onclick="appendValue('9')">9</button>
+                <button onclick="appendValue('/')">÷</button>
+                <button onclick="appendValue('**')">xʸ</button>
+
+                <!-- Row 5 -->
+                <button onclick="appendValue('4')">4</button>
+                <button onclick="appendValue('5')">5</button>
+                <button onclick="appendValue('6')">6</button>
+                <button onclick="appendValue('*')">×</button>
+                <button onclick="calculateFunction('inverse')">1/x</button>
+
+                <!-- Row 6 -->
+                <button onclick="appendValue('1')">1</button>
+                <button onclick="appendValue('2')">2</button>
+                <button onclick="appendValue('3')">3</button>
+                <button onclick="appendValue('-')">−</button>
+                <button onclick="appendValue(Math.PI)">π</button>
+
+                <!-- Row 7 -->
+                <button onclick="appendValue('0')" class="zero">0</button>
+                <button onclick="appendValue('.')">.</button>
+                <button onclick="appendValue('+')">+</button>
+                <button onclick="appendValue(Math.E)">e</button>
+
+                <!-- Row 8 -->
+                <button class="equal" onclick="calculate()">=</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
